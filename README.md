@@ -9,7 +9,7 @@ predmetu *Platformno odvisen razvoj aplikacij*.
 
 ## Pregled: od hiše do aplikacije
 
-Home Assistant za hišo, ki jo je Anej postavil za Silvana, združuje [vpiši število] naprav in 1875
+Home Assistant za hišo, ki sem jo postavil za dedka (Silvana), združuje ogromno različnih naprav oz. 1875
 entitet.
 
 ![Home Assistant nadzorna plošča](docs/images/ha-dashboard.png)
@@ -32,7 +32,7 @@ Aplikacija HA-Viewer tak odgovor prebere in ga prikaže na telefonu:
 
 Home Assistant je odprtokodna platforma za pametni dom, ki naprave različnih proizvajalcev združi na
 enem mestu in jih izpostavi prek enotnega REST API-ja. To omogoča, da lastna aplikacija dostopa do
-vseh naprav z enim protokolom. Tehnologije nismo obravnavali pri študiju.
+vseh naprav z enim protokolom. Tehnologijo nisem obravnaval pri študiju.
 
 ## Prednosti
 
@@ -61,14 +61,14 @@ trenutno 762,437 aktivnih namestitev, dejansko število je višje, ker analitiko
 ## Časovna in prostorska zahtevnost
 
 - **Časovna:** en HTTP klic `GET /api/states` vrne vse entitete (linearno glede na njihovo število).
-  V naši namestitvi je to [1875] entitet, odgovor pride takoj ob zahtevi.
+  V naši namestitvi je to 1875 entitet, odgovor pride takoj ob zahtevi.
 - **Prostorska:** strežnik teče na Raspberry Pi ali strežniku, zgodovina se hrani v lokalni bazi
   (SQLite). Odjemalec drži v pomnilniku seznam entitet.
 
 ## Vzdrževanje
 
 Repozitorij [home-assistant/core](https://github.com/home-assistant/core) je jedro platforme.
-Aktivnih razvijalcev: [vpiši iz zavihka Contributors]. Zadnja izdaja: [vpiši iz zavihka Releases].
+Aktivnih razvijalcev: 5702. Zadnja izdaja: 2026.12.2.
 Izdaje izhajajo redno.
 
 ## Scenariji uporabe
