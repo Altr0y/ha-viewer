@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">HA-Viewer</string>
+    <string name="url_hint">Home Assistant URL (http://192.168.x.x:8123)</string>
+    <string name="token_hint">Long-lived access token</string>
+    <string name="connect">Connect</string>
+    <string name="summary_format">Entities found: %1$d (showing %2$d)</string>
+    <string name="connecting">Connecting...</string>
+    <string name="fill_fields">Enter the URL and the token</string>
+</resources>
